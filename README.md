@@ -8,7 +8,7 @@
 [![Platform](https://shields.io)](https://github.com/matveyprokof789-cmd/AntiBlue_Antivirus)
 [![Language](https://shields.io)](#)
 
-[EN English] (#-english) • [🇷🇺 Русский](#-русский)
+[EN English](#-english) • [🇷🇺 Русский](#-русский)
 
 </div>
 
