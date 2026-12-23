@@ -26,12 +26,13 @@
 
 ### 🚀 Installation & Usage
 1. Go to the **[Releases](https://github.com/matveyprokof789-cmd/AntiBlue_Antivirus/releases)** page.
-2. Download the latest executable file from the **Assets** section (`v5.1` is recommended).
+2. Download the latest executable file from the **Assets** section (`v5.1FB` is recommended).
 3. Run the application on your Windows PC.
 4. Choose your preferred language (`EN` or `RU`) and start scanning!
 
 ### 📜 Version History
-* **v5.1 (Latest):** Added language switching (Ru / En) and fixed known bugs.
+* **v5.1FB:** Fixed Buges
+* **v5.1:** Added language switching (Ru / En) and fixed known bugs.
 * **v5.0:** Major interface and core functionality overhaul.
 * **v3.0:** Early antivirus scanner release.
 
@@ -51,12 +52,13 @@
 
 ### 🚀 Установка и запуск
 1. Перейди на страницу **[Релизов (Releases)](https://github.com/matveyprokof789-cmd/AntiBlue_Antivirus/releases)**.
-2. Скачай актуальный установочный или исполняемый файл из раздела **Assets** (рекомендуется версия `v5.1`).
+2. Скачай актуальный установочный или исполняемый файл из раздела **Assets** (рекомендуется версия `v5.1FB`).
 3. Запусти программу на своём ПК под управлением Windows.
 4. Выбери удобный язык (`RU` или `EN`) и начни проверку!
 
 ### 📜 История версий
-* **v5.1 (Актуальная):** Добавлено переключение языков (Ru / En) и исправлены ошибки.
+* **v5.1FB:** Исправлены ошибки 
+* **v5.1:** Добавлено переключение языков (Ru / En) и исправлены ошибки.
 * **v5.0:** Крупное обновление интерфейса и основных функций.
 * **v3.0:** Ранняя версия антивирусного сканера.
 
